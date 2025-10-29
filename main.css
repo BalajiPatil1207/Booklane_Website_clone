@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+.mobile {
+  position: relative;
+  animation:mobile-scroll 10s linear infinite;
+}
+
+@keyframes mobile-scroll {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-500px);
+  }
+}
